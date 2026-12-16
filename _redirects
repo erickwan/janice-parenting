@@ -1,0 +1,5 @@
+# Old Squarespace addresses, so existing links and search results keep working
+/home          /          301
+/contact-form  /contact   301
+/get-started   /contact   301
+/our-approach  /          301
